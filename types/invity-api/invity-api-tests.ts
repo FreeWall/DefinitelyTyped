@@ -100,6 +100,8 @@ const dexEt: ExchangeTrade = {
         sendBtc: 1,
         receiveBtc: 1,
     },
+    bridgeSpeed: 'standard',
+
 };
 
 const sft: SellFiatTrade = {
@@ -286,6 +288,7 @@ const exchangeTradeQuoteRequest: ExchangeTradeQuoteRequest = {
     sendStringAmount: "0.1",
     fromAddress: "fromAddress",
     receiveAddress: "receiveAddress",
+    bridgeSpeed: 'standard',
 };
 
 const buyListResponse: BuyListResponse = {
